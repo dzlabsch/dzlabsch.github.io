@@ -19,25 +19,26 @@ At DZLabs GmbH, we believe that strategic AI adoption combined with robust infra
 ## Core AI Expertise
 
 ### 🤖 **Large Language Model Platforms**
-* **OpenAI ChatGPT** - GPT-4, GPT-4 Turbo, Custom GPTs
-* **Anthropic Claude** - Claude 3.5 Sonnet, Claude 3 Opus, Constitutional AI
-* **Google Gemini** - Gemini Pro, Gemini Ultra, Multimodal AI
-* **Microsoft Copilot** - Copilot for Microsoft 365, Azure OpenAI Service
-* **Open Source LLMs** - Llama 2/3, Mistral, Code Llama, Vicuna
+* **Anthropic Claude** - Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2, Claude Code, Claude Agent SDK
+* **OpenAI** - GPT-6 series, Codex, Agents SDK, Azure OpenAI
+* **Google Gemini** - Gemini 4 models, Gemini Live API, Vertex AI
+* **Microsoft Copilot** - Microsoft 365 Copilot, Copilot Studio, GitHub Copilot
+* **Open-Weight LLMs** - Qwen4, DeepSeek V4.1 Flash, Mistral Large 4, Gemma 4, gpt-oss, Llama 4 for on-premises and sovereign AI
 
 ### 🧠 **AI Consulting Services**
-* **Agentic AI Workflows** - Multi-agent orchestration, tool-using agents, autonomous task execution
-* **Enterprise LLM Integration** - Secure API deployment, fine-tuning, RAG implementation
-* **AI-Powered Automation** - Intelligent document processing, predictive analytics, RPA enhancement
-* **Custom AI Solutions** - Domain-specific models, conversational AI, AI-driven decision systems
-* **AI Strategy & Governance** - Responsible AI deployment, data privacy, model lifecycle management
+* **Agentic AI Workflows** - Multi-agent orchestration, tool-using agents, coding agents, human-in-the-loop approvals
+* **Enterprise LLM Integration** - Secure API deployment, Model Context Protocol (MCP) servers, RAG, fine-tuning
+* **AI-Powered Automation** - Intelligent document processing, AI operations (AIOps), self-healing infrastructure
+* **Custom AI Solutions** - Domain-specific assistants, voice and multimodal AI, AI-driven decision systems
+* **AI Strategy & Governance** - EU AI Act and Swiss FADP readiness, AI security, model lifecycle and cost management
 
 ### 💡 **Advanced AI Technologies**
-* **Retrieval-Augmented Generation (RAG)** - Knowledge base integration, semantic search
-* **Vector Databases** - Pinecone, Weaviate, Chroma, Qdrant
-* **AI Orchestration Frameworks** - LangChain, LlamaIndex, Semantic Kernel
-* **Machine Learning Operations (MLOps)** - Model deployment, monitoring, versioning
-* **Prompt Engineering** - Chain-of-thought, few-shot learning, prompt optimization
+* **Model Context Protocol (MCP)** - Connecting agents to enterprise tools, data and APIs
+* **Retrieval-Augmented Generation (RAG)** - Hybrid and agentic search, knowledge graphs
+* **Vector Databases** - pgvector, Qdrant, Weaviate, Pinecone
+* **Agent Frameworks** - Claude Agent SDK, OpenAI Agents SDK, LangGraph, LlamaIndex, Semantic Kernel
+* **LLMOps & Evaluation** - Evals, tracing, guardrails, prompt caching, cost and latency tuning
+* **Local Inference** - vLLM, Ollama, llama.cpp on GPU servers and edge devices
 
 ### 🛠 **Technical Infrastructure**
 
@@ -60,12 +61,12 @@ At DZLabs GmbH, we believe that strategic AI adoption combined with robust infra
 * **Docker & Kubernetes** - Containerized AI workloads
 * **Cloud Platforms** - AWS, Azure, GCP AI services
 * **Edge Computing** - Local AI inference deployment
+* **GPU Infrastructure** - Sizing and operating private AI clusters
 * **API Gateways** - Secure AI service exposure
 
 ## Industry Recognition & Certifications
 
 * **16x VMware vExpert** (Virtualization & Cloud)
-* **AI/ML Specializations** - OpenAI, Google Cloud AI, Azure AI
 * **Enterprise Architecture** - 25+ years in large-scale systems
 * **Published Author** - Technical books on virtualization and AI integration
 * **Technology Thought Leader** - Speaker at international conferences
