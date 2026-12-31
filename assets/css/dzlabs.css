@@ -54,15 +54,15 @@ a:hover, a:focus { color: var(--dz-ink); }
 }
 .navbar-custom .navbar-nav .nav-link { text-transform: none; letter-spacing: 0; }
 @media (min-width: 1200px) {
-  .navbar-custom .navbar-nav .nav-item:last-child .nav-link {
+  .navbar-custom .navbar-nav .nav-item:not(.dropdown):last-child .nav-link {
     background: var(--dz-ink);
     color: #FFFFFF;
-    padding: 0.6rem 1.2rem;
+    padding: 0.6rem 1.75rem;
     margin-left: 0.75rem;
     margin-right: 1rem;
   }
-  .navbar-custom .navbar-nav .nav-item:last-child .nav-link:hover,
-  .navbar-custom .navbar-nav .nav-item:last-child .nav-link:focus {
+  .navbar-custom .navbar-nav .nav-item:not(.dropdown):last-child .nav-link:hover,
+  .navbar-custom .navbar-nav .nav-item:not(.dropdown):last-child .nav-link:focus {
     background: var(--dz-red);
     color: #FFFFFF;
     opacity: 1;
@@ -163,16 +163,6 @@ a:hover, a:focus { color: var(--dz-ink); }
 .dz-service .dz-num { font-family: var(--dz-display); font-weight: 700; font-size: 0.9rem; color: var(--dz-red-text); }
 .dz-service h3 { font-size: 1.5rem; margin: 1rem 0; }
 .dz-service p { font-size: 0.95rem; line-height: 1.6; margin: 0; }
-
-.dz-dark { background: var(--dz-ink); color: #E6E6E6; }
-.dz-dark h2, .dz-dark h3 { color: #FFFFFF; }
-.dz-dark .dz-eyebrow { color: var(--dz-red-on-dark); }
-.dz-product { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); gap: 4rem; align-items: center; padding-top: 7rem; padding-bottom: 7rem; }
-.dz-product-lead { font-size: 1.35rem; line-height: 1.45; margin: 1.5rem 0; }
-.dz-dash-list { list-style: none; padding: 0; margin: 0 0 2rem; color: #CCCCCC; }
-.dz-dash-list li { padding-left: 1.75rem; position: relative; margin-bottom: 0.75rem; }
-.dz-dash-list li::before { content: "—"; position: absolute; left: 0; color: var(--dz-red-on-dark); font-weight: 700; }
-.dz-product img { width: 100%; border: 1px solid #333333; }
 
 .dz-why { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 4rem; }
 .dz-why > div > p { font-size: 1.1rem; line-height: 1.6; margin-top: 1.5rem; }
